@@ -14,3 +14,6 @@
   from = "/home"
   to = "/"
   status = 301
+
+[[plugins]]
+  package = "./netlify/plugins/emg-indexnow"
